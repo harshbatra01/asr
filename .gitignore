@@ -7,6 +7,9 @@
 __pycache__/
 *.pyc
 
+# Large cached datasets (keep small extracted samples only)
+data/shrutilipi/**/*.parquet
+
 # Keep demo outputs in-repo; ignore only transient logs.
 results/*.jsonl
 results/*.log
