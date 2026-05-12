@@ -1,0 +1,22 @@
+source_file,audio_file,note
+New Recording 3.m4a,audio_01_koramangala_quiet.wav,user-provided row 01
+New Recording 4.m4a,audio_02_indiranagar_quiet.wav,user-provided row 02
+New Recording 5.m4a,audio_03_whitefield_quiet.wav,user-provided row 03
+New Recording 7.m4a,audio_04_marathahalli_quiet.wav,user-provided row 05
+New Recording 17.m4a,audio_05_jayanagar_quiet.wav,user-provided row 06
+New Recording 18.m4a,audio_06_rajajinagar_quiet.wav,user-provided row 07
+New Recording 19.m4a,audio_07_hebbal_noise.wav,user-provided row 08
+New Recording 32.m4a,audio_08_yelahanka_noise.wav,newly added Yelahanka clip
+New Recording 20.m4a,audio_09_banashankari_noise.wav,user-provided row 10
+New Recording 21.m4a,audio_10_hsr_layout_noise.wav,user-provided row 11
+New Recording 22.m4a,audio_11_btm_layout_noise.wav,user-provided row 12
+New Recording 23.m4a,audio_12_majestic_noise.wav,user-provided row 13
+New Recording 24.m4a,audio_13_silk_board_phone.wav,user-provided row 14
+New Recording 25.m4a,audio_14_bellandur_phone.wav,user-provided row 15
+New Recording 26.m4a,audio_15_sarjapur_phone.wav,user-provided row 16
+New Recording 27.m4a,audio_16_bommanahalli_phone.wav,user-provided row 17
+New Recording 28.m4a,audio_17_kr_puram_fast.wav,user-provided row 18
+New Recording 29.m4a,audio_18_peenya_whisper.wav,user-provided row 19
+New Recording 30.m4a,audio_19_yeshwanthpur_rushed.wav,user-provided row 20
+New Recording 31.m4a,audio_20_electronic_city_quiet.wav,user-provided Electronic City row
+New Recording 6.m4a,,excluded duplicate Electronic City recording

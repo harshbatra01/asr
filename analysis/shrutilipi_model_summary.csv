@@ -1,0 +1,2 @@
+model,wer,cer,latency_ms,n
+deepgram_nova2,0.1789,0.1532,3929.356,25

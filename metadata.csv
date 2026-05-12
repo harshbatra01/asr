@@ -1,0 +1,21 @@
+audio_file,condition,language,localities,ground_truth
+audio_01_koramangala_quiet.wav,quiet,hinglish,Koramangala,haan bhai main koramangala mein rehta hoon kaam ke paas hi hai
+audio_02_indiranagar_quiet.wav,quiet,hinglish,Indiranagar,mera ghar indiranagar mein hai metro station se paidal aata hoon
+audio_03_whitefield_quiet.wav,quiet,hinglish,Whitefield,whitefield bahut door hai yaar traffic mein ghanta lag jaata hai
+audio_04_marathahalli_quiet.wav,quiet,hinglish,Marathahalli,marathahalli se hoon main bridge ke paas wala area jaanta hai na
+audio_05_jayanagar_quiet.wav,quiet,hinglish,Jayanagar,jayanagar mein rehta hoon purana area hai lekin achha hai
+audio_06_rajajinagar_quiet.wav,quiet,hinglish,Rajajinagar,rajajinagar mein ghar hai mera bangalore west side
+audio_07_hebbal_noise.wav,noise,hinglish,Hebbal,hebbal flyover ke paas rehta hoon traffic toh hamesha rehti hai
+audio_08_yelahanka_noise.wav,noise,hinglish,Yelahanka,yelahanka new town mein hoon thoda bahar hai city se
+audio_09_banashankari_noise.wav,noise,hinglish,Banashankari,banashankari mein rehta hoon temple ke paas wala area
+audio_10_hsr_layout_noise.wav,noise,hinglish,HSR Layout,hsr layout sector 2 ghar hai mera
+audio_11_btm_layout_noise.wav,noise,hinglish,BTM Layout,btm layout mein hoon abhi kya kaam hai
+audio_12_majestic_noise.wav,noise,hinglish,Majestic,majestic ke paas hoon bus stand wala area
+audio_13_silk_board_phone.wav,phone,hinglish,Silk Board,silk board ke paas rehta hoon junction toh jaante ho na
+audio_14_bellandur_phone.wav,phone,hinglish,Bellandur,bellandur mein hoon outer ring road ke paas
+audio_15_sarjapur_phone.wav,phone,hinglish,Sarjapur Road,sarjapur road pe ghar hai wipro office ke aas paas
+audio_16_bommanahalli_phone.wav,phone,hinglish,Bommanahalli,bommanahalli mein rehta hoon electronics city road pe
+audio_17_kr_puram_fast.wav,fast,hinglish,KR Puram,kr puram railway station ke paas hoon main
+audio_18_peenya_whisper.wav,whisper,hinglish,Peenya,peenya industrial area mein kaam karta hoon
+audio_19_yeshwanthpur_rushed.wav,rushed,hinglish,Yeshwanthpur,yeshwanthpur mein rehta hoon circle ke paas
+audio_20_electronic_city_quiet.wav,quiet,hinglish,Electronic City,electronic city mein office hai subah 7 baje nikalna padta hai

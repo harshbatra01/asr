@@ -1,0 +1,5 @@
+model,ehr_strict,ehr_alias_aware,n
+deepgram_nova2,20.0,95.0,20
+indicwhisper,10.0,90.0,20
+openai_whisper_1,50.0,75.0,20
+whisper_large_v3,95.0,100.0,20

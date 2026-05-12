@@ -1,0 +1,21 @@
+# OS / editor noise
+.DS_Store
+.localized
+
+# Python envs / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Keep demo outputs in-repo; ignore only transient logs.
+results/*.jsonl
+results/*.log
+recordings/*.wav
+recordings/*.m4a
+recordings/*.mp3
+recordings/*.flac
+# Keep demo charts in-repo; ignore PDFs + notebook checkpoints.
+analysis/*.pdf
+analysis/.ipynb_checkpoints/
+.env
+

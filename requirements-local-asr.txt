@@ -1,0 +1,8 @@
+-r requirements.txt
+torch>=2.2.0
+torchaudio>=2.2.0
+transformers>=4.41.0
+accelerate>=0.30.0
+datasets[audio]>=2.19.0
+onnx==1.20.1
+onnxruntime==1.20.1

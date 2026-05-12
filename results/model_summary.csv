@@ -1,0 +1,5 @@
+model,wer,cer,ehr_strict,ehr_alias_aware,latency_ms,n
+deepgram_nova2,1.126,0.62,20.0,95.0,3084,20
+indicwhisper,0.494,0.285,10.0,90.0,5802,20
+openai_whisper_1,1.416,0.669,50.0,75.0,1752,20
+whisper_large_v3,0.146,0.094,95.0,100.0,9791,20

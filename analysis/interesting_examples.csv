@@ -1,0 +1,9 @@
+model,audio_file,condition,language,localities,wer,entity_hit,ground_truth,hypothesis
+openai_whisper_1,audio_06_rajajinagar_quiet.wav,quiet,hinglish,Rajajinagar,2.125,1,rajajinagar mein ghar hai mera bangalore west side,"राजाजीनगर में घर है मेरा, बैंगलोर वेस्ट साइड।"
+openai_whisper_1,audio_20_electronic_city_quiet.wav,quiet,hinglish,Electronic City,2.0,1,electronic city mein office hai subah 7 baje nikalna padta hai,"इलेक्ट्रॉनिक सिटी में ऑफिस है, सुबह सात बजे निकलना पड़ता है।"
+openai_whisper_1,audio_02_indiranagar_quiet.wav,quiet,hinglish,Indiranagar,1.8182,1,mera ghar indiranagar mein hai metro station se paidal aata hoon,"मेरा घर इंदिरानगर में है, मेट्रो स्टेशन से पैदल आता हूँ।"
+openai_whisper_1,audio_09_banashankari_noise.wav,noise,hinglish,Banashankari,1.7778,1,banashankari mein rehta hoon temple ke paas wala area,बनाशंकरी में रहता हूँ टेम्पल के पास वाला एरिया।
+openai_whisper_1,audio_16_bommanahalli_phone.wav,phone,hinglish,Bommanahalli,1.75,1,bommanahalli mein rehta hoon electronics city road pe,Bommanahalli में रहता हूँ इलेक्ट्रॉनिक सिटी रोड पे।
+openai_whisper_1,audio_17_kr_puram_fast.wav,fast,hinglish,KR Puram,1.75,1,kr puram railway station ke paas hoon main,केआर पुरम रेलवे स्टेशन के पास हूँ मैं।
+openai_whisper_1,audio_03_whitefield_quiet.wav,quiet,hinglish,Whitefield,1.6364,1,whitefield bahut door hai yaar traffic mein ghanta lag jaata hai,"Whitefield बहुत दूर है यार, ट्रैफिक में घंटा लग जाता है।"
+deepgram_nova2,audio_06_rajajinagar_quiet.wav,quiet,hinglish,Rajajinagar,1.625,1,rajajinagar mein ghar hai mera bangalore west side,राजा जी नगर में घर है मेरा west side बैंगलोर में.
